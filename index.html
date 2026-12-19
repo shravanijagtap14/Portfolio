@@ -2,199 +2,457 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio | AI & Data Analytics</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #0f172a;
-            color: white;
-            line-height: 1.7;
-        }
-
-        header {
-            padding: 20px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: #111827;
-            position: sticky;
-            top: 0;
-        }
-
-        header h2 { color: #38bdf8; }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-        }
-
-        nav a:hover { color: #38bdf8; }
-
-        section {
-            padding: 65px 10%;
-        }
-
-        .hero {
-            min-height: 400px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        h1 { font-size: 42px; }
-
-        h1 span, h2 { color: #38bdf8; }
-
-        .hero p {
-            margin: 15px 0;
-            font-size: 18px;
-        }
-
-        .button {
-            display: inline-block;
-            background: #38bdf8;
-            color: #0f172a;
-            padding: 10px 20px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 12px;
-            width: fit-content;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 22px;
-            border-radius: 10px;
-            margin-top: 18px;
-        }
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-top: 20px;
-        }
-
-        .skills span {
-            background: #1e293b;
-            padding: 10px 18px;
-            border-radius: 6px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 25px;
-            background: #111827;
-        }
-
-        a { color: #38bdf8; }
-
-        @media(max-width: 650px) {
-            header { flex-direction: column; gap: 10px; }
-            nav a { margin: 5px; }
-            h1 { font-size: 32px; }
-            section { padding: 45px 7%; }
-        }
-        .profile-photo {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 4px solid #38bdf8;
-    margin-bottom: 20px;
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
-    </style>
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+:root {
+    --blue: #38bdf8;
+    --purple: #818cf8;
+    --card: #141e30;
+    --muted: #9ca3af;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    background: rgba(11,17,32,0.95);
+    border-bottom: 1px solid #263449;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--blue);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+.hero {
+    min-height: 650px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    background:
+    radial-gradient(ellipse at 80% 30%, #172d4d 0%, transparent 45%);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: var(--blue);
+    border: 1px solid #284b6a;
+    background: #12263c;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-size: 13px;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #38bdf8, #a5b4fc);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.profile-photo {
+    width: 290px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 30px;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 45px #38bdf833;
+    background: var(--card);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 23px;
+    margin: 5px 8px 5px 0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: #07111e;
+}
+
+.secondary {
+    border: 1px solid #64748b;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 20px #38bdf833;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: var(--muted);
+}
+
+.about-card, .skill-card, .project-card, .contact-card {
+    background: var(--card);
+    border: 1px solid #263449;
+    padding: 28px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.about-card p {
+    color: var(--muted);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    text-align: center;
+    font-weight: 600;
+}
+
+.skill-card span {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.skill-card:hover, .project-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--blue);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card h3 {
+    margin-bottom: 12px;
+    color: var(--blue);
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.tech {
+    color: #a5b4fc;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-card {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact-card p {
+    color: var(--muted);
+    margin: 15px 0;
+}
+
+footer {
+    border-top: 1px solid #263449;
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width: 800px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .profile-photo {
+        width: 230px;
+        height: 260px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<header>
-    <h2>My Portfolio</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+<nav>
+    <div class="logo">Portfolio.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
 
-
+<!-- HOME -->
 <section class="hero" id="home">
-    <img src="profile.jpeg"
-     alt="My Profile Photo"
-     class="profile-photo">
 
-    <h1>Hello, I'm <span>Your Name</span></h1>
-    <p>Computer Engineering Student | Aspiring AI/ML Engineer</p>
-    <p>Python | AI/ML | Data Analytics</p>
-    <a class="button" href="#projects">View My Projects</a>
+    <div class="hero-content">
+
+        <span class="tag">Welcome to my portfolio</span>
+
+        <h1>Hi, I'm <span class="gradient">Shravani Jagtap</span></h1>
+
+        <h2>Aspiring AI/ML Engineer</h2>
+
+        <p>
+            Computer Engineering student passionate about
+            Artificial Intelligence, Machine Learning and
+            Data Analytics. I love learning new technologies
+            and turning ideas into meaningful solutions.
+        </p>
+
+        <a class="btn primary" href="#projects">Explore My Work →</a>
+
+        <a class="btn secondary" href="resume.pdf" target="_blank">
+            My Resume ↗
+        </a>
+
+    </div>
+
+    <img src="./profile.jpeg"
+         alt="My Profile Photo"
+         class="profile-photo">
+
 </section>
 
-
+<!-- ABOUT -->
 <section id="about">
-    <h2>About Me</h2>
-    <div class="card">
-        I am a Computer Engineering student interested in
-        Artificial Intelligence, Machine Learning and Data Analytics.
-        I enjoy learning new technologies and building practical projects.
+
+    <div class="section-heading">
+        <h2>About <span class="gradient">Me</span></h2>
+        <p>A little introduction about me</p>
     </div>
+
+    <div class="about-card">
+        <p>
+            I am a Computer Engineering student with an interest
+            in Artificial Intelligence, Machine Learning and
+            Data Analytics. I enjoy solving problems, exploring
+            innovative technologies and developing practical
+            projects. 
+        </p>
+    </div>
+
 </section>
 
+<!-- SKILLS -->
 <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills">
-        <span>Python</span>
-        <span>SQL</span>
-        <span>Machine Learning</span>
-        <span>Data Analytics</span>
-        <span>Power BI</span>
-        <span>Excel</span>
-        <span>HTML</span>
-        <span>CSS</span>
+
+    <div class="section-heading">
+        <h2>My <span class="gradient">Skills</span></h2>
+        <p>Technologies I am learning and working with</p>
     </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <span>🐍</span>Python
+        </div>
+
+        <div class="skill-card">
+            <span>🗄️</span>SQL
+        </div>
+
+        <div class="skill-card">
+            <span>🤖</span>Machine Learning
+        </div>
+
+        <div class="skill-card">
+            <span>📊</span>Data Analytics
+        </div>
+
+        <div class="skill-card">
+            <span>📈</span>Power BI
+        </div>
+
+        <div class="skill-card">
+            <span>📑</span>Excel
+        </div>
+
+        <div class="skill-card">
+            <span>🌐</span>HTML & CSS
+        </div>
+
+        <div class="skill-card">
+            <span>🧠</span>Generative AI
+        </div>
+
+    </div>
+
 </section>
 
+<!-- PROJECTS -->
 <section id="projects">
-    <h2>My Projects</h2>
 
-    <div class="card">
-        <h3>Road Accident Analysis Dashboard</h3>
-        <p>Analyzed road accident data and created a dashboard
-        to understand accident trends and patterns.</p>
-        <p>Technologies: Power BI, Data Analytics</p>
-        <a href="YOUR_PROJECT_LINK">View Project</a>
+    <div class="section-heading">
+        <h2>My <span class="gradient">Projects</span></h2>
+        <p>Some of my work and learning experiences</p>
     </div>
 
-   
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Road Accident Analysis Dashboard</h3>
+
+            <p>
+                An interactive dashboard to analyze road accident
+                data, understand accident trends and visualize
+                important insights.
+            </p>
+
+            <div class="tech">Power BI | Data Analytics | Excel</div>
+
+            <a href="YOUR_PROJECT_LINK" class="btn secondary">
+                View Project →
+            </a>
+        </div>
+
+    </div>
+
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
-    <h2>Contact Me:7387609979</h2>
-    <div class="card">
-        <p>Email: jagtapshravani123@gmail.com</p>
-        <p>GitHub: <a href="YOUR_GITHUB_LINK">My GitHub</a></p>
-        <p>LinkedIn: <a href="YOUR_LINKEDIN_LINK">My LinkedIn</a></p>
+
+    <div class="section-heading">
+        <h2>Let's <span class="gradient">Connect</span></h2>
+        <p>Feel free to contact me for opportunities and collaboration.</p>
     </div>
-    <a class="button" href="resume.pdf" target="_blank">
-        View My Resume
-    </a>
+
+    <div class="contact-card">
+
+        <h3>Get in Touch</h3>
+
+        <p>Email: jagtapshravani123@gmail.com</p>
+
+        <a class="btn primary" href="mailto:YOUR_EMAIL">
+            Email Me
+        </a>
+
+        <a class="btn secondary"
+           href="YOUR_LINKEDIN_LINK" target="_blank">
+            LinkedIn ↗
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/shravanijagtap14"
+           target="_blank">
+            GitHub ↗
+        </a>
+
+    </div>
+
 </section>
 
 <footer>
-    <p>© 2026 Your Name | All Rights Reserved</p>
+    © 2026 Your Name | Designed with passion.
 </footer>
 
 </body>
