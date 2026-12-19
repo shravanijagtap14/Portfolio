@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.7;
+        }
+
+        header {
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111827;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 { color: #38bdf8; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover { color: #38bdf8; }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .hero {
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        h1 { font-size: 42px; }
+
+        h1 span, h2 { color: #38bdf8; }
+
+        .hero p {
+            margin: 15px 0;
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0f172a;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 12px;
+            width: fit-content;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 10px;
+            margin-top: 18px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .skills span {
+            background: #1e293b;
+            padding: 10px 18px;
+            border-radius: 6px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+        }
+
+        a { color: #38bdf8; }
+
+        @media(max-width: 650px) {
+            header { flex-direction: column; gap: 10px; }
+            nav a { margin: 5px; }
+            h1 { font-size: 32px; }
+            section { padding: 45px 7%; }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Hello, I'm <span>Your Name</span></h1>
+    <p>Computer Engineering Student | Aspiring AI/ML Engineer</p>
+    <p>Passionate about Python, Artificial Intelligence and Data Analytics.</p>
+    <a class="button" href="#projects">View My Projects</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        I am a Computer Engineering student interested in
+        Artificial Intelligence, Machine Learning and Data Analytics.
+        I enjoy learning new technologies and building practical projects.
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>SQL</span>
+        <span>Machine Learning</span>
+        <span>Data Analytics</span>
+        <span>Power BI</span>
+        <span>Excel</span>
+        <span>HTML</span>
+        <span>CSS</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Road Accident Analysis Dashboard</h3>
+        <p>Analyzed road accident data and created a dashboard
+        to understand accident trends and patterns.</p>
+        <p>Technologies: Power BI, Data Analytics</p>
+        <a href="YOUR_PROJECT_LINK">View Project</a>
+    </div>
+
+   
+</section>
+
+<section id="contact">
+    <h2>Contact Me:7387609979</h2>
+    <div class="card">
+        <p>Email: jagtapshravani123@gmail.com</p>
+        <p>GitHub: <a href="YOUR_GITHUB_LINK">My GitHub</a></p>
+        <p>LinkedIn: <a href="YOUR_LINKEDIN_LINK">My LinkedIn</a></p>
+    </div>
+    <a class="button" href="resume.pdf" target="_blank">
+        View My Resume
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
